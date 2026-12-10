@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-10T05:09:57+00:00",
+  "generado": "2026-12-10T11:09:57+00:00",
   "fuente": "Longevidad Gamificada — pestaña registro",
   "ultima_fecha": "2026-12-10",
-  "saldo_total": 125,
-  "total_hoy": 0,
+  "saldo_total": 136,
+  "total_hoy": 6.166666666666667,
   "tipos": [
     {
       "nombre": "Flexiones",
-      "saldo": 17.583333333333325,
-      "hoy": 0
+      "saldo": 19.083333333333325,
+      "hoy": 1.5
     },
     {
       "nombre": "Dominadas",
@@ -27,8 +27,8 @@
     },
     {
       "nombre": "Sentadillas",
-      "saldo": 12.083333333333336,
-      "hoy": 0
+      "saldo": 16.750000000000004,
+      "hoy": 4.666666666666667
     },
     {
       "nombre": "Aerob",
@@ -44,7 +44,7 @@
   "historia": [
     {
       "fecha": "2026-12-10",
-      "saldo": 125
+      "saldo": 136
     },
     {
       "fecha": "2026-12-09",
