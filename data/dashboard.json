@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-20T05:09:58+00:00",
+  "generado": "2026-12-20T11:09:57+00:00",
   "fuente": "Longevidad Gamificada — pestaña registro",
   "ultima_fecha": "2026-12-20",
-  "saldo_total": 133,
-  "total_hoy": 0,
+  "saldo_total": 134,
+  "total_hoy": 1,
   "tipos": [
     {
       "nombre": "Flexiones",
@@ -12,8 +12,8 @@
     },
     {
       "nombre": "Dominadas",
-      "saldo": 14.333333333333336,
-      "hoy": 0
+      "saldo": 15.333333333333336,
+      "hoy": 1
     },
     {
       "nombre": "tirón horiz",
@@ -44,7 +44,7 @@
   "historia": [
     {
       "fecha": "2026-12-20",
-      "saldo": 133
+      "saldo": 134
     },
     {
       "fecha": "2026-12-19",
