@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-23T11:10:03+00:00",
+  "generado": "2026-12-23T17:10:00+00:00",
   "fuente": "Longevidad Gamificada — pestaña registro",
   "ultima_fecha": "2026-12-23",
-  "saldo_total": 146,
-  "total_hoy": 7,
+  "saldo_total": 148,
+  "total_hoy": 9,
   "tipos": [
     {
       "nombre": "Flexiones",
@@ -17,8 +17,8 @@
     },
     {
       "nombre": "tirón horiz",
-      "saldo": 19.333333333333314,
-      "hoy": 3
+      "saldo": 21.333333333333314,
+      "hoy": 5
     },
     {
       "nombre": "Abdomin",
@@ -44,7 +44,7 @@
   "historia": [
     {
       "fecha": "2026-12-23",
-      "saldo": 146
+      "saldo": 148
     },
     {
       "fecha": "2026-12-22",
