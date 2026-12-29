@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-29T05:09:57+00:00",
+  "generado": "2026-12-29T11:10:01+00:00",
   "fuente": "Longevidad Gamificada — pestaña registro",
   "ultima_fecha": "2026-12-29",
-  "saldo_total": 143,
-  "total_hoy": 0,
+  "saldo_total": 144,
+  "total_hoy": 0.5,
   "tipos": [
     {
       "nombre": "Flexiones",
-      "saldo": 18.583333333333325,
-      "hoy": 0
+      "saldo": 19.083333333333325,
+      "hoy": 0.5
     },
     {
       "nombre": "Dominadas",
@@ -44,7 +44,7 @@
   "historia": [
     {
       "fecha": "2026-12-29",
-      "saldo": 143
+      "saldo": 144
     },
     {
       "fecha": "2026-12-28",
