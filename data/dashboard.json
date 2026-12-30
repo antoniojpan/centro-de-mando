@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-30T05:09:57+00:00",
+  "generado": "2026-12-30T11:10:31+00:00",
   "fuente": "Longevidad Gamificada — pestaña registro",
   "ultima_fecha": "2026-12-30",
-  "saldo_total": 143,
-  "total_hoy": 0,
+  "saldo_total": 145,
+  "total_hoy": 1,
   "tipos": [
     {
       "nombre": "Flexiones",
@@ -32,8 +32,8 @@
     },
     {
       "nombre": "Aerob",
-      "saldo": 13,
-      "hoy": 0
+      "saldo": 15,
+      "hoy": 1
     },
     {
       "nombre": "VO2max",
@@ -44,11 +44,11 @@
   "historia": [
     {
       "fecha": "2026-12-30",
-      "saldo": 143
+      "saldo": 145
     },
     {
       "fecha": "2026-12-29",
-      "saldo": 152
+      "saldo": 153
     },
     {
       "fecha": "2026-12-28",
